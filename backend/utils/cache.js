@@ -1,0 +1,8 @@
+// backend/utils/cache.js
+const NodeCache = require('node-cache');
+
+// Shared in-memory cache instance with a 60-second Time-To-Live (TTL)
+// All hub reads and invalidations use the single key 'hubs:all'
+const cache = new NodeCache({ stdTTL: 60 });
+
+module.exports = cache;

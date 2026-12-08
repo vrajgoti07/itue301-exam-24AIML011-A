@@ -1,0 +1,8 @@
+# Root .gitignore
+# Ignore installed dependencies, environment secrets, and production build outputs
+node_modules/
+.env
+backend/.env
+frontend/dist/
+dist/
+*.log
